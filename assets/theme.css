@@ -1,0 +1,99 @@
+/* ============================================================
+   Light / dark theme switch
+   Light = the original design. Dark = everything below,
+   switched on by <html data-theme="dark"> (see theme.js).
+   ============================================================ */
+
+/* ---------- Toggle button in the header ---------- */
+.header-actions{display:flex;align-items:center;gap:18px}
+.theme-toggle{width:36px;height:36px;border-radius:50%;border:1px solid var(--line);background:transparent;color:var(--ink);display:grid;place-items:center;cursor:pointer;padding:0;transition:background .2s,border-color .2s,transform .2s}
+.theme-toggle:hover{border-color:#9fbf63;transform:rotate(-12deg)}
+.theme-toggle:focus-visible{outline:2px solid #6f9141;outline-offset:3px}
+.theme-toggle svg{width:17px;height:17px;fill:currentColor}
+.theme-toggle .icon-sun{display:none}
+html[data-theme="dark"] .theme-toggle .icon-sun{display:block}
+html[data-theme="dark"] .theme-toggle .icon-moon{display:none}
+html.theme-anim,html.theme-anim *{transition:background-color .35s ease,color .35s ease,border-color .35s ease,fill .35s ease,stroke .35s ease!important}
+
+/* ---------- Dark theme ---------- */
+html[data-theme="dark"]{
+  --paper:#0f1513;--ink:#e8ece4;--muted:#9aa69e;--line:#26312c;--deep:#0a0f0d;
+  --surface:#151e1a;--surface-2:#1b2621;--soft:#a3ae9f;--accent:#b6dc6a;
+  color-scheme:dark;
+}
+html[data-theme="dark"] .main-nav a{color:var(--muted)}
+html[data-theme="dark"] .main-nav a:hover,html[data-theme="dark"] .site-footer a:hover{color:var(--accent)}
+html[data-theme="dark"] .eyebrow{color:var(--muted)}
+html[data-theme="dark"] .eyebrow-divider{color:#4b5751}
+html[data-theme="dark"] h1 em,html[data-theme="dark"] .contact-section h2 em{color:var(--accent)}
+html[data-theme="dark"] .hero-intro,
+html[data-theme="dark"] .intro-aside p,
+html[data-theme="dark"] .section-note,
+html[data-theme="dark"] .skills-copy>p:last-child,
+html[data-theme="dark"] .experience-main>p,
+html[data-theme="dark"] .experience-points li,
+html[data-theme="dark"] .focus-card p,
+html[data-theme="dark"] .project-body p{color:var(--muted)}
+html[data-theme="dark"] .button-dark{background:var(--green);color:#0f1513}
+html[data-theme="dark"] .button-dark span{color:#0f1513}
+html[data-theme="dark"] .text-link{border-bottom-color:#4a5650}
+html[data-theme="dark"] .hero-meta{border-left-color:#3a4640}
+html[data-theme="dark"] .hero-meta span,html[data-theme="dark"] .hero-index,html[data-theme="dark"] .art-caption{color:#7f8c84}
+html[data-theme="dark"] .index-line{background:#3a4640}
+
+/* hero artwork */
+html[data-theme="dark"] .hero-art{background:var(--surface)}
+html[data-theme="dark"] .hero-art:before,html[data-theme="dark"] .hero-art:after{border-color:#24302a}
+html[data-theme="dark"] .art-orbit{border-color:#2c3832}
+html[data-theme="dark"] .network-lines{stroke:#3e4c44}
+html[data-theme="dark"] .network-nodes{fill:#8fb04d;stroke:var(--surface)}
+html[data-theme="dark"] .network-nodes circle:nth-child(3),html[data-theme="dark"] .network-nodes circle:nth-child(8){fill:var(--green)}
+html[data-theme="dark"] .art-label{background:var(--surface);color:var(--muted)}
+html[data-theme="dark"] .art-label span{color:var(--accent)}
+html[data-theme="dark"] .center-ring{border-color:#3e4c44;box-shadow:0 0 0 9px var(--surface),0 0 0 10px #2c3832}
+html[data-theme="dark"] .art-portrait .center-ring{box-shadow:0 0 0 10px var(--surface),0 0 0 11px #2c3832,0 0 0 26px var(--surface),0 0 0 27px #26312c}
+
+/* sections */
+html[data-theme="dark"] .section-kicker{color:#a9c07c}
+html[data-theme="dark"] .focus-section{background:#121a17}
+html[data-theme="dark"] .focus-card{background:var(--surface-2)}
+html[data-theme="dark"] .focus-featured{background:#22301d}
+html[data-theme="dark"] .card-top{color:#7f8c84}
+html[data-theme="dark"] .card-icon{color:var(--accent)}
+html[data-theme="dark"] .tag-row span{border-color:#2e3a34;color:var(--soft)}
+html[data-theme="dark"] .experience-date,html[data-theme="dark"] .role-company{color:#a9c07c}
+html[data-theme="dark"] .experience-date span,html[data-theme="dark"] .section-number{color:#7f8c84}
+html[data-theme="dark"] .experience-points li:before,html[data-theme="dark"] .experience-arrow{color:var(--accent)}
+html[data-theme="dark"] .education-section{background:#0a0f0d;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+html[data-theme="dark"] .skill-cloud span{border-color:#2e3a34;color:#c9d1c5}
+html[data-theme="dark"] .skill-cloud small{color:#8fa676}
+html[data-theme="dark"] .contact-section{color:#17201d}
+html[data-theme="dark"] .contact-section h2 em{color:#56702e}
+html[data-theme="dark"] .site-footer>span,html[data-theme="dark"] .site-footer>a:last-child{color:var(--muted)}
+
+/* projects */
+html[data-theme="dark"] .project-card{background:var(--surface);border-color:var(--line)}
+html[data-theme="dark"] .project-thumb{background:var(--surface-2);border-bottom-color:var(--line)}
+
+/* chat box */
+html[data-theme="dark"] .chat-panel{background:var(--paper);border-color:var(--line);box-shadow:0 24px 60px #0009}
+html[data-theme="dark"] .chat-contacts{background:var(--surface);border-bottom-color:var(--line)}
+html[data-theme="dark"] .chat-contacts a{background:var(--surface-2);border-color:#2e3a34;color:var(--ink)}
+html[data-theme="dark"] .chat-contacts a:hover{background:#23302a;border-color:#6f9141}
+html[data-theme="dark"] .chat-contacts svg{fill:var(--accent)}
+html[data-theme="dark"] .chat-contacts small{color:var(--muted)}
+html[data-theme="dark"] .chat-bubble.from-me{background:var(--surface-2);border-color:#2e3a34;color:var(--ink)}
+html[data-theme="dark"] .chat-bubble.from-visitor{background:var(--green);color:#0f1513}
+html[data-theme="dark"] .chat-note{background:#1d2918;border-color:#2e3d22;color:var(--accent)}
+html[data-theme="dark"] .chat-form{background:#121a17;border-top-color:var(--line)}
+html[data-theme="dark"] .chat-field>span,html[data-theme="dark"] .chat-foot{color:var(--muted)}
+html[data-theme="dark"] .chat-field input,html[data-theme="dark"] .chat-field textarea{background:var(--surface);border-color:#2e3a34;color:var(--ink)}
+html[data-theme="dark"] .chat-reset{color:var(--accent)}
+html[data-theme="dark"] .chat-launcher{border:1px solid #2a3530;box-shadow:0 10px 30px #0008}
+
+@media(max-width:620px){.header-actions{gap:12px}.theme-toggle{width:32px;height:32px}}
+@media(prefers-reduced-motion:reduce){html.theme-anim,html.theme-anim *{transition:none!important}.theme-toggle:hover{transform:none}}
+
+/* readable text on the green contact block in dark mode */
+html[data-theme="dark"] .contact-top .section-kicker{color:#516534}
+html[data-theme="dark"] .contact-star{color:#607b35}
