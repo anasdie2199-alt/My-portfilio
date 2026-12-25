@@ -108,3 +108,9 @@
 
 /* keep the small hero caption fully inside the round artwork */
 .art-caption{right:22%;bottom:13%}
+
+/* ---------- Contact form result, and room for Netlify's badge in the corner ---------- */
+.chat-note-link{display:block;margin-top:6px;font-weight:700;color:inherit}
+.chat-widget{bottom:84px}
+.chat-panel{max-height:min(640px,calc(100vh - 170px))}
+@media(max-width:620px){.chat-widget{bottom:78px}.chat-panel{max-height:calc(100vh - 160px)}}
